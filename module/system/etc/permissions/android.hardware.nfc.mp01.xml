@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MP01 NFC Fix: the Android 15 build ships the NXP NFC driver + HAL
+     but omits these feature declarations, so the NFC service never starts. -->
+<permissions>
+    <feature name="android.hardware.nfc" />
+    <feature name="android.hardware.nfc.any" />
+    <feature name="android.hardware.nfc.hce" />
+    <feature name="android.hardware.nfc.hcef" />
+</permissions>

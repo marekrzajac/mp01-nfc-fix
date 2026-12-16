@@ -1,0 +1,6 @@
+id=mp01_nfc_fix
+name=MP01 NFC Fix
+version=v1.2
+versionCode=3
+author=marekrzajac & Claude
+description=Restores NFC on the Minimal Phone MP01 Android 15 build: declares the missing NFC features, re-enables the NFC app, and patches a screen-on deadlock in libnfc_nci_jni that crashed NFC.
